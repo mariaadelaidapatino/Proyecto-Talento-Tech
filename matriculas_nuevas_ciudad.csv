@@ -1,0 +1,159 @@
+DEPARTAMENTO,CIUDAD,2024,2025,2026,TOTAL
+Bogotá D.C.,bogota,5213,3178,10683,19074
+Antioquia,medellin,834,634,3161,4629
+Antioquia,envigado,570,491,1560,2621
+Valle del Cauca,cali,598,475,1178,2251
+Cundinamarca,funza,332,147,170,649
+Cundinamarca,chia,290,122,212,624
+Antioquia,sabaneta,203,114,194,511
+Risaralda,pereira,192,105,161,458
+Caldas,manizales,50,143,170,363
+Cundinamarca,mosquera,131,136,68,335
+Nariño,mosquera,131,136,68,335
+Atlántico,barranquilla,69,66,176,311
+Santander,giron,51,47,199,297
+Antioquia,rionegro,46,50,165,261
+Santander,rionegro,46,50,165,261
+Valle del Cauca,palmira,48,5,177,230
+Meta,villavicencio,45,34,145,224
+Santander,bucaramanga,79,68,64,211
+Cundinamarca,madrid,79,45,67,191
+Tolima,ibague,43,44,87,174
+Quindío,armenia,29,41,82,152
+Antioquia,armenia,29,41,82,152
+Norte de Santander,villa del rosario,0,19,91,110
+Cundinamarca,la calera,0,4,100,104
+Cundinamarca,cota,32,20,26,78
+Cundinamarca,zipaquira,30,10,29,69
+Quindío,circasia,3,7,58,68
+Norte de Santander,cucuta,5,13,47,65
+Santander,barrancabermeja,2,9,43,54
+Bolívar,cartagena,3,3,43,49
+Atlántico,sabanagrande,0,2,47,49
+Norte de Santander,villa del rosario,47,0,0,47
+Huila,neiva,14,6,15,35
+Boyacá,tunja,5,5,19,29
+Valle del Cauca,guacari,5,9,10,24
+Bolívar,clemencia,0,0,24,24
+Antioquia,itagui,4,12,7,23
+Cundinamarca,cajica,18,0,4,22
+Antioquia,la ceja,0,5,16,21
+Córdoba,monteria,1,1,17,19
+Casanare,yopal,0,1,18,19
+Antioquia,la estrella,0,5,13,18
+Valle del Cauca,tulua,2,3,10,15
+Bolívar,turbaco,4,0,11,15
+Cauca,popayan,6,1,6,13
+Santander,piedecuesta,3,2,8,13
+Cundinamarca,la calera,13,0,0,13
+Cundinamarca,girardot,2,1,10,13
+Cesar,san diego,0,2,10,12
+Nariño,pasto,0,2,10,12
+Valle del Cauca,restrepo,0,4,7,11
+Cundinamarca,sopo,2,6,3,11
+Antioquia,la estrella,11,0,0,11
+Meta,restrepo,0,4,7,11
+Guainía,puerto colombia,0,1,9,10
+Cundinamarca,soacha,0,8,2,10
+Atlántico,puerto colombia,0,1,9,10
+Meta,acacias,3,3,3,9
+Santander,floridablanca,2,1,5,8
+Antioquia,la ceja,8,0,0,8
+Cundinamarca,fusagasuga,1,2,5,8
+Boyacá,villa de leyva,0,2,6,8
+Meta,puerto lopez,0,1,6,7
+Norte de Santander,los patios,0,2,5,7
+Caquetá,belen de los andaquies,0,1,5,6
+Valle del Cauca,guadalajara de buga,0,0,6,6
+Risaralda,dosquebradas,1,0,5,6
+Magdalena,santa marta,0,1,5,6
+Antioquia,marinilla,3,2,1,6
+Antioquia,guarne,0,3,3,6
+Quindío,calarca,0,0,6,6
+Valle del Cauca,cartago,0,1,5,6
+Cundinamarca,ricaurte,4,0,1,5
+Antioquia,el carmen de viboral,0,1,4,5
+Antioquia,el santuario,0,0,5,5
+Boyacá,combita,0,2,3,5
+Cundinamarca,soacha,5,0,0,5
+Nariño,ricaurte,4,0,1,5
+Boyacá,duitama,0,0,5,5
+Cesar,valledupar,2,2,0,4
+San Andrés y Providencia,san andres,4,0,0,4
+Antioquia,girardota,1,2,1,4
+Antioquia,narino,0,0,4,4
+Santander,san andres,4,0,0,4
+Cauca,villa rica,4,0,0,4
+Boyacá,sogamoso,0,1,3,4
+Valle del Cauca,caicedonia,0,0,4,4
+Tolima,melgar,4,0,0,4
+Nariño,narino,0,0,4,4
+Cundinamarca,narino,0,0,4,4
+Norte de Santander,pamplona,1,0,2,3
+Boyacá,paipa,1,0,2,3
+Cesar,la paz,0,1,2,3
+Antioquia,bello,2,0,1,3
+Tolima,mariquita,1,1,1,3
+Santander,la paz,0,1,2,3
+Valle del Cauca,jamundi,2,0,1,3
+Risaralda,santa rosa de cabal,0,2,1,3
+Meta,restrepo,3,0,0,3
+Santander,san andres,0,1,2,3
+Magdalena,santa marta,3,0,0,3
+San Andrés y Providencia,san andres,0,1,2,3
+Bolívar,arjona,0,1,1,2
+Valle del Cauca,andalucia,0,0,2,2
+Magdalena,aracataca,0,2,0,2
+Huila,rivera,0,1,1,2
+Norte de Santander,los patios,2,0,0,2
+Santander,lebrija,0,0,2,2
+Boyacá,nobsa,0,0,2,2
+Risaralda,santa rosa de cabal,2,0,0,2
+Boyacá,villa de leyva,2,0,0,2
+Cauca,santander de quilichao,2,0,0,2
+Cundinamarca,sibate,2,0,0,2
+Cundinamarca,silvania,0,0,2,2
+Atlántico,candelaria,0,1,0,1
+Caldas,anserma,0,0,1,1
+Santander,barichara,0,1,0,1
+Caquetá,belen de los andaquies,1,0,0,1
+Antioquia,copacabana,0,0,1,1
+Caldas,chinchina,1,0,0,1
+Valle del Cauca,candelaria,0,1,0,1
+Cundinamarca,caqueza,1,0,0,1
+Sucre,corozal,0,0,1,1
+Valle del Cauca,el cerrito,0,1,0,1
+Antioquia,el bagre,1,0,0,1
+Antioquia,el carmen de viboral,1,0,0,1
+Cundinamarca,pacho,0,0,1,1
+Boyacá,moniquira,1,0,0,1
+Cauca,miranda,0,1,0,1
+Nariño,la union,1,0,0,1
+Sucre,la union,1,0,0,1
+Antioquia,la union,1,0,0,1
+Valle del Cauca,la union,1,0,0,1
+Atlántico,malambo,0,0,1,1
+Atlántico,galapa,0,1,0,1
+Norte de Santander,el zulia,0,0,1,1
+Valle del Cauca,ginebra,1,0,0,1
+Huila,garzon,0,0,1,1
+Meta,guamal,0,1,0,1
+Tolima,honda,0,0,1,1
+Magdalena,guamal,0,1,0,1
+Boyacá,guateque,1,0,0,1
+Valle del Cauca,roldanillo,1,0,0,1
+La Guajira,riohacha,0,0,1,1
+Huila,pitalito,1,0,0,1
+Huila,palermo,0,1,0,1
+Córdoba,planeta rica,0,0,1,1
+Cauca,puerto tejada,0,1,0,1
+Guainía,puerto colombia,1,0,0,1
+Atlántico,puerto colombia,1,0,0,1
+Sucre,sincelejo,0,0,1,1
+Antioquia,santafe de antioquia,1,0,0,1
+Cesar,san diego,1,0,0,1
+Boyacá,santa rosa de viterbo,0,1,0,1
+Santander,san gil,0,1,0,1
+Cundinamarca,ubate,0,1,0,1
+Cundinamarca,villeta,0,1,0,1
+Valle del Cauca,yumbo,0,1,0,1

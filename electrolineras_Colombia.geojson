@@ -1,0 +1,2812 @@
+{
+  "type": "FeatureCollection",
+  "generator": "overpass-turbo",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+  "timestamp": "2026-06-02T13:56:45Z",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/24587409",
+        "addr:street": "Avenida Carrera 68",
+        "amenity": "charging_station",
+        "area": "yes",
+        "name": "Compensar",
+        "source": "Kaart Ground Survey 2017"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -74.1000012,
+              4.6601196
+            ],
+            [
+              -74.0999204,
+              4.6597063
+            ],
+            [
+              -74.0994183,
+              4.6598044
+            ],
+            [
+              -74.0994991,
+              4.6602177
+            ],
+            [
+              -74.1000012,
+              4.6601196
+            ]
+          ]
+        ]
+      },
+      "id": "way/24587409"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/58069884",
+        "amenity": "charging_station",
+        "area": "yes",
+        "name": "Bolera Compensar"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -74.100201,
+              4.6619825
+            ],
+            [
+              -74.0997172,
+              4.6620561
+            ],
+            [
+              -74.0998122,
+              4.6625869
+            ],
+            [
+              -74.1002992,
+              4.6625003
+            ],
+            [
+              -74.100273,
+              4.6623541
+            ],
+            [
+              -74.1002694,
+              4.6623337
+            ],
+            [
+              -74.1002433,
+              4.6621877
+            ],
+            [
+              -74.1002397,
+              4.6621679
+            ],
+            [
+              -74.1002364,
+              4.6621491
+            ],
+            [
+              -74.1002156,
+              4.6620328
+            ],
+            [
+              -74.100201,
+              4.6619825
+            ]
+          ]
+        ]
+      },
+      "id": "way/58069884"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/770877089",
+        "amenity": "charging_station",
+        "bicycle": "yes",
+        "motorcar": "no",
+        "scooter": "no",
+        "truck": "no"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -75.5926665,
+              6.2740675
+            ],
+            [
+              -75.592655,
+              6.2740153
+            ],
+            [
+              -75.5925786,
+              6.274032
+            ],
+            [
+              -75.59259,
+              6.2740841
+            ],
+            [
+              -75.5926665,
+              6.2740675
+            ]
+          ]
+        ]
+      },
+      "id": "way/770877089"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1287510426",
+        "access": "yes",
+        "amenity": "charging_station",
+        "brand": "ChargePoint",
+        "brand:wikidata": "Q5176149",
+        "capacity": "2",
+        "name": "Terpel V",
+        "operator": "ChargePoint",
+        "operator:wikidata": "Q5176149"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -73.4025072,
+              5.4909897
+            ],
+            [
+              -73.4025045,
+              5.490963
+            ],
+            [
+              -73.4025099,
+              5.490939
+            ],
+            [
+              -73.4023973,
+              5.4909337
+            ],
+            [
+              -73.4023999,
+              5.4909844
+            ],
+            [
+              -73.4025072,
+              5.4909897
+            ]
+          ]
+        ]
+      },
+      "id": "way/1287510426"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1307972111",
+        "access": "yes",
+        "amenity": "charging_station",
+        "brand": "ChargePoint",
+        "brand:wikidata": "Q5176149",
+        "capacity": "2",
+        "fee": "yes",
+        "name": "Terpel Voltex Diamante Bosconia",
+        "operator": "ChargePoint",
+        "operator:wikidata": "Q5176149",
+        "payment:credit_cards": "yes"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -73.8336097,
+              9.8923365
+            ],
+            [
+              -73.8337887,
+              9.8922454
+            ],
+            [
+              -73.8336912,
+              9.8920769
+            ],
+            [
+              -73.8335408,
+              9.8921782
+            ],
+            [
+              -73.8336097,
+              9.8923365
+            ]
+          ]
+        ]
+      },
+      "id": "way/1307972111"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1307974455",
+        "access": "yes",
+        "amenity": "charging_station",
+        "brand": "Voltex",
+        "capacity": "50",
+        "charge": "1550 COL",
+        "fee": "yes",
+        "name": "Punto de carga Voltex Dagota",
+        "operator": "Terpel",
+        "payment:app": "yes"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -73.5695152,
+              7.1289184
+            ],
+            [
+              -73.5694866,
+              7.128845
+            ],
+            [
+              -73.569408,
+              7.1288663
+            ],
+            [
+              -73.5694294,
+              7.1289397
+            ],
+            [
+              -73.5695152,
+              7.1289184
+            ]
+          ]
+        ]
+      },
+      "id": "way/1307974455"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1495331519",
+        "amenity": "charging_station"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -75.6719375,
+              4.5359651
+            ],
+            [
+              -75.6720736,
+              4.5358413
+            ],
+            [
+              -75.6720419,
+              4.5358067
+            ],
+            [
+              -75.6719058,
+              4.5359305
+            ],
+            [
+              -75.6719375,
+              4.5359651
+            ]
+          ]
+        ]
+      },
+      "id": "way/1495331519"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1425506843",
+        "amenity": "charging_station",
+        "operator": "parqueadero"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.1761094,
+          4.4339497
+        ]
+      },
+      "id": "node/1425506843"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1425506845",
+        "amenity": "charging_station",
+        "operator": "parqueadero"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.1742773,
+          4.4345063
+        ]
+      },
+      "id": "node/1425506845"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1425517218",
+        "amenity": "charging_station",
+        "operator": "parqueadero"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.1752052,
+          4.4346944
+        ]
+      },
+      "id": "node/1425517218"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1432332118",
+        "amenity": "charging_station",
+        "brand": "Terpel",
+        "brand:wikidata": "Q7703003",
+        "fuel:electricity": "yes",
+        "name": "Voltex Altoque Terpel La Báscula",
+        "operator": "Terpel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1438069,
+          4.8737206
+        ]
+      },
+      "id": "node/1432332118"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3811577575",
+        "amenity": "charging_station",
+        "brand": "EPM",
+        "name": "Punto de carga Primax Nutibara"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.5981622,
+          6.2479558
+        ]
+      },
+      "id": "node/3811577575"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4183850706",
+        "amenity": "charging_station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.6389734,
+          8.4945515
+        ]
+      },
+      "id": "node/4183850706"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4198874895",
+        "amenity": "charging_station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.1366164,
+          10.1715442
+        ]
+      },
+      "id": "node/4198874895"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4228100589",
+        "amenity": "charging_station",
+        "operator": "Compañia de Puertos Asociados COMPAS S.A."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.5233343,
+          10.396103
+        ]
+      },
+      "id": "node/4228100589"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4698352896",
+        "amenity": "charging_station",
+        "operator": "Megamovimientos"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.4429278,
+          10.3487713
+        ]
+      },
+      "id": "node/4698352896"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4708823689",
+        "amenity": "charging_station",
+        "operator": "GEOAMBIENTAL S.A  AT-08"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.6022859,
+          8.2208319
+        ]
+      },
+      "id": "node/4708823689"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4801534121",
+        "amenity": "charging_station",
+        "brand": "EPM",
+        "name": "Punto de carga EDS Acapulco (Caldas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.8588404,
+          5.0036485
+        ]
+      },
+      "id": "node/4801534121"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4919717422",
+        "amenity": "charging_station",
+        "operator": "Terpel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.7676234,
+          6.8618319
+        ]
+      },
+      "id": "node/4919717422"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5188775821",
+        "amenity": "charging_station",
+        "operator": "Isagen"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.5595502,
+          6.2133021
+        ]
+      },
+      "id": "node/5188775821"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5223516622",
+        "amenity": "charging_station",
+        "operator": "hotel las olas"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.4870299,
+          10.3437219
+        ]
+      },
+      "id": "node/5223516622"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5607919121",
+        "amenity": "charging_station",
+        "operator": "crucero de candelaria"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.3529871,
+          3.3947443
+        ]
+      },
+      "id": "node/5607919121"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5735256504",
+        "amenity": "charging_station",
+        "brand": "Energicar",
+        "name": "Punto de carga Unicentro Cali"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.5405095,
+          3.3734571
+        ]
+      },
+      "id": "node/5735256504"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5869758585",
+        "amenity": "charging_station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.7359131,
+          4.7919288
+        ]
+      },
+      "id": "node/5869758585"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6326550385",
+        "amenity": "charging_station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.2176759,
+          2.8904877
+        ]
+      },
+      "id": "node/6326550385"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6400658176",
+        "access": "yes",
+        "amenity": "charging_station",
+        "brand": "EPM",
+        "capacity": "2",
+        "fee": "no",
+        "name": "Punto de carga Ecoestación ESSA - EDS San Rafel Petrobras",
+        "operator": "ESSA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.120127,
+          7.1166407
+        ]
+      },
+      "id": "node/6400658176"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6409892986",
+        "amenity": "charging_station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.4240266,
+          3.7898289
+        ]
+      },
+      "id": "node/6409892986"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6422112485",
+        "amenity": "charging_station",
+        "operator": "puerto de embarque fluvial"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.1472326,
+          2.1708575
+        ]
+      },
+      "id": "node/6422112485"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6876702735",
+        "amenity": "charging_station",
+        "authentication:membership_card": "yes",
+        "authentication:nfc": "yes",
+        "capacity": "1",
+        "name": "EDS Terpel - Cruz Roja",
+        "opening_hours": "24/7",
+        "operator": "Terpel",
+        "socket:type1": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.0883747,
+          4.6739285
+        ]
+      },
+      "id": "node/6876702735"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6876710563",
+        "amenity": "charging_station",
+        "authentication:none": "yes",
+        "bicycle": "yes",
+        "brand": "EVX",
+        "capacity": "2",
+        "fee": "no",
+        "motorcar": "yes",
+        "name": "Estación de carga de Unicentro",
+        "opening_hours": "24/7",
+        "operator": "Codensa",
+        "scooter": "yes",
+        "socket:chademo": "1",
+        "socket:nema_5_15": "4",
+        "socket:type1": "1",
+        "socket:type1_combo": "1",
+        "socket:type2": "2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.0421981,
+          4.7026605
+        ]
+      },
+      "id": "node/6876710563"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6876729187",
+        "amenity": "charging_station",
+        "authentication:none": "yes",
+        "capacity": "2",
+        "fee": "no",
+        "motorcar": "yes",
+        "name": "Autogermana 128",
+        "opening_hours": "Mo-Fr 09:00-19:00; Sa 10:00-18:00; Su 11:00-15:00",
+        "operator": "Autogermana",
+        "socket:type1": "2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.0291324,
+          4.7041608
+        ]
+      },
+      "id": "node/6876729187"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6876751154",
+        "amenity": "charging_station",
+        "authentication:none": "yes",
+        "fee": "no",
+        "motorcar": "yes",
+        "name": "Estación de carga El Retiro",
+        "opening_hours": "Mo-Th 10:00-20:00; Fr,Sa 10:00-21:00; Su 12:00-19:00; PH off",
+        "socket:type1": "2",
+        "socket:type2": "1",
+        "socket:typee": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.0541601,
+          4.6659334
+        ]
+      },
+      "id": "node/6876751154"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6876751240",
+        "amenity": "charging_station",
+        "authentication:nfc": "yes",
+        "name": "Estación de carga Aparcar 114",
+        "operator": "Codensa",
+        "socket:gb-t20234": "4",
+        "socket:type2": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.0497546,
+          4.6972245
+        ]
+      },
+      "id": "node/6876751240"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6876755454",
+        "amenity": "charging_station",
+        "authentication:nfc": "yes",
+        "brand": "Voltop",
+        "motorcar": "yes",
+        "name": "Punto de carga Aparcar Calle 77",
+        "operator": "Codensa",
+        "socket:gb-t20234": "4",
+        "socket:type2": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.0596073,
+          4.664195
+        ]
+      },
+      "id": "node/6876755454"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6876762284",
+        "amenity": "charging_station",
+        "operator": "Codensa",
+        "socket:gb-t20234": "12"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.0969481,
+          4.6676296
+        ]
+      },
+      "id": "node/6876762284"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6876765986",
+        "amenity": "charging_station",
+        "name": "Estación de carga Tercer Milenio",
+        "operator": "Codensa"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.0827122,
+          4.5962124
+        ]
+      },
+      "id": "node/6876765986"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6876777150",
+        "amenity": "charging_station",
+        "authentication:none": "yes",
+        "fee": "no",
+        "motorcar": "yes",
+        "name": "Estación de carga Centro Internacional",
+        "operator": "Hotel Tequendama",
+        "socket:nema_5_15": "5"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.0709682,
+          4.613668
+        ]
+      },
+      "id": "node/6876777150"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6876783132",
+        "amenity": "charging_station",
+        "name": "Estación de carga Uniandes - Santo Domingo",
+        "operator": "Universiad de Los Andes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.0656976,
+          4.6044764
+        ]
+      },
+      "id": "node/6876783132"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6876784306",
+        "amenity": "charging_station",
+        "name": "Estación de carga Carulla 102",
+        "operator": "Car-B",
+        "socket:type1": "2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.0511265,
+          4.6873009
+        ]
+      },
+      "id": "node/6876784306"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6900649800",
+        "amenity": "charging_station",
+        "motorcar": "yes",
+        "name": "Ministerio de Minas y Energía",
+        "socket:type1": "1",
+        "socket:type2": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.0955052,
+          4.6467369
+        ]
+      },
+      "id": "node/6900649800"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7123129887",
+        "amenity": "charging_station",
+        "operator": "Familia sosa Ferreira"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.9170808,
+          4.2528671
+        ]
+      },
+      "id": "node/7123129887"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7142533362",
+        "amenity": "charging_station",
+        "name": "Punto de carga Parque del Café"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.771321,
+          4.5416075
+        ]
+      },
+      "id": "node/7142533362"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8197570718",
+        "amenity": "charging_station",
+        "operator": "IDEMA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.0597441,
+          8.1629255
+        ]
+      },
+      "id": "node/8197570718"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9014326117",
+        "amenity": "charging_station",
+        "man_made": "chimney"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.7476826,
+          10.687515
+        ]
+      },
+      "id": "node/9014326117"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9288466215",
+        "access": "customers",
+        "amenity": "charging_station",
+        "capacity": "2",
+        "fee": "yes",
+        "name": "Voltex Chusacá",
+        "operator": "Terpel",
+        "socket:chademo": "1",
+        "socket:type1_combo": "1",
+        "socket:type2": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.2408513,
+          4.5502777
+        ]
+      },
+      "id": "node/9288466215"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9288524337",
+        "access": "customers",
+        "amenity": "charging_station",
+        "capacity": "2",
+        "fee": "yes",
+        "name": "Punto de carga Voltex Autopista Norte",
+        "operator": "Terpel",
+        "socket:chademo": "1",
+        "socket:type1_combo": "1",
+        "socket:type2": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.195471,
+          4.788985
+        ]
+      },
+      "id": "node/9288524337"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9291976131",
+        "amenity": "charging_station",
+        "brand": "Terpel",
+        "name": "Punto de carga Doil Gas"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.4026767,
+          9.2800865
+        ]
+      },
+      "id": "node/9291976131"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9414815176",
+        "amenity": "charging_station",
+        "description": "Recarga de vehículos eléctricos",
+        "name": "Estación de carga Voltex EDS La Juana"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.0243184,
+          4.7311372
+        ]
+      },
+      "id": "node/9414815176"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9499336071",
+        "amenity": "charging_station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.6895499,
+          4.7930094
+        ]
+      },
+      "id": "node/9499336071"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9562476928",
+        "amenity": "charging_station",
+        "brand": "Terpel",
+        "name": "Punto de carga Voltex  EDS El Recreo"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.2332229,
+          3.9933336
+        ]
+      },
+      "id": "node/9562476928"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9677034304",
+        "amenity": "charging_station",
+        "crossing": "yes",
+        "crossing:island": "no",
+        "name": "Voltex El Sol Altoque Sbarro"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.0314863,
+          4.8456146
+        ]
+      },
+      "id": "node/9677034304"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9889664652",
+        "amenity": "charging_station",
+        "brand": "Terpel",
+        "name": "Punto de carga Voltex Melgar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.6099104,
+          4.2527903
+        ]
+      },
+      "id": "node/9889664652"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9902522850",
+        "amenity": "charging_station",
+        "brand": "Terpel",
+        "name": "Punto de carga Voltex El Encierro (Medellín)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.5689967,
+          6.2246036
+        ]
+      },
+      "id": "node/9902522850"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9918156574",
+        "amenity": "charging_station",
+        "brand": "Terpel",
+        "name": "Punto de carga Voltex Ancón Sur"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.6324296,
+          6.1391467
+        ]
+      },
+      "id": "node/9918156574"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9956803544",
+        "amenity": "charging_station",
+        "brand": "Terpel",
+        "name": "Punto de carga Voltex Río Córdoba"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.206247,
+          11.0271613
+        ]
+      },
+      "id": "node/9956803544"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9962307528",
+        "amenity": "charging_station",
+        "brand": "Terpel",
+        "name": "Punto de carga Voltex Montecristo"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.6229167,
+          5.5763827
+        ]
+      },
+      "id": "node/9962307528"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10007796363",
+        "access": "yes",
+        "amenity": "charging_station",
+        "brand": "EPM",
+        "capacity": "2",
+        "fee": "yes",
+        "name": "Ecoestación Tres Esquinas",
+        "operator": "Empresa de Energía del Quindío"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.6892903,
+          4.5188674
+        ]
+      },
+      "id": "node/10007796363"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10047349917",
+        "amenity": "charging_station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.4815466,
+          3.6033194
+        ]
+      },
+      "id": "node/10047349917"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10069022269",
+        "amenity": "charging_station",
+        "brand": "Terpel",
+        "name": "Punto de carga Voltex EDS Garota"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.4571231,
+          6.3024139
+        ]
+      },
+      "id": "node/10069022269"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10112713052",
+        "amenity": "charging_station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.2231794,
+          4.011005
+        ]
+      },
+      "id": "node/10112713052"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10692021906",
+        "amenity": "charging_station",
+        "name": "Carga para vehículos Electricos"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.6071987,
+          2.4520753
+        ]
+      },
+      "id": "node/10692021906"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10697442797",
+        "amenity": "charging_station",
+        "capacity": "6",
+        "name": "Estacion de gasolina"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.5781242,
+          6.2605317
+        ]
+      },
+      "id": "node/10697442797"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10782549305",
+        "amenity": "charging_station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.5317658,
+          3.4531058
+        ]
+      },
+      "id": "node/10782549305"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11034495218",
+        "amenity": "charging_station",
+        "brand": "EPM",
+        "fee": "yes",
+        "mapillary": "334866845086570",
+        "name": "Punto de carga Tambo El Privilegio (Risaralda)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.6367228,
+          4.8557347
+        ]
+      },
+      "id": "node/11034495218"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11371338669",
+        "amenity": "charging_station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.0815754,
+          4.620202
+        ]
+      },
+      "id": "node/11371338669"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11371341369",
+        "amenity": "charging_station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.0807165,
+          4.6195983
+        ]
+      },
+      "id": "node/11371341369"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11371343170",
+        "amenity": "charging_station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.0793336,
+          4.6177741
+        ]
+      },
+      "id": "node/11371343170"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11898838069",
+        "amenity": "charging_station",
+        "name": "Me quede Barado 7 mayo 2024"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.7988582,
+          11.1734289
+        ]
+      },
+      "id": "node/11898838069"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12116274742",
+        "amenity": "charging_station",
+        "man_made": "charge_point",
+        "name": "Punto de carga Voltex Altoque Cogua",
+        "socket:chademo": "1",
+        "socket:type1_combo": "1",
+        "socket:type2": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9438727,
+          5.0689782
+        ]
+      },
+      "id": "node/12116274742"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12116283928",
+        "amenity": "charging_station",
+        "man_made": "charge_point",
+        "name": "Punto de carga Voltex Santana",
+        "socket:chademo": "1",
+        "socket:type1_combo": "1",
+        "socket:type2": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.4857246,
+          6.052615
+        ]
+      },
+      "id": "node/12116283928"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12116340724",
+        "amenity": "charging_station",
+        "man_made": "charge_point",
+        "name": "Punto de carga Voltex Spinelis",
+        "socket:chademo": "1",
+        "socket:gb_dc": "1",
+        "socket:type2": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.4024718,
+          5.491021
+        ]
+      },
+      "id": "node/12116340724"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12116350406",
+        "amenity": "charging_station",
+        "fee": "yes",
+        "man_made": "charge_point",
+        "name": "Punto de carga Voltex Piedecuesta",
+        "socket:chademo": "1",
+        "socket:type1_combo": "1",
+        "socket:type2": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.0521321,
+          6.9980135
+        ]
+      },
+      "id": "node/12116350406"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12452877366",
+        "amenity": "charging_station",
+        "name": "Punto de carga Voltex Molinos II (Flandes)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.8470519,
+          4.2550129
+        ]
+      },
+      "id": "node/12452877366"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12587816248",
+        "amenity": "charging_station",
+        "name": "Carga para vehículos Electricos"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.6071614,
+          2.4520899
+        ]
+      },
+      "id": "node/12587816248"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13009390806",
+        "amenity": "charging_station",
+        "brand": "Terpel",
+        "name": "Punto de carga Voltex La Mesa"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.4501097,
+          4.6349275
+        ]
+      },
+      "id": "node/13009390806"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13009399238",
+        "amenity": "charging_station",
+        "name": "Punto de carga Compensar Lagosol (Girardot)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.6973072,
+          4.2242205
+        ]
+      },
+      "id": "node/13009399238"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13009406831",
+        "access": "yes",
+        "amenity": "charging_station",
+        "brand": "Terpel",
+        "name": "Voltex Las Vegas",
+        "operator": "Terpel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1548099,
+          4.5806448
+        ]
+      },
+      "id": "node/13009406831"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13009418551",
+        "amenity": "charging_station",
+        "name": "Punto de carga Voltex Avenida Boyacá"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.0908722,
+          4.6944168
+        ]
+      },
+      "id": "node/13009418551"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13009441841",
+        "amenity": "charging_station",
+        "name": "Punto de carga Voltex La Metro Dual (Calarcá)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.6556115,
+          4.5065061
+        ]
+      },
+      "id": "node/13009441841"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13009449028",
+        "amenity": "charging_station",
+        "name": "Punto de carga EDS Terpel Molinos II (Flandes)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.8361207,
+          4.2545802
+        ]
+      },
+      "id": "node/13009449028"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13009456155",
+        "amenity": "charging_station",
+        "man_made": "charge_point",
+        "name": "Punto de carga El Triángulo Energy C. C. Unicentro (Villavicencio)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.6339701,
+          4.141634
+        ]
+      },
+      "id": "node/13009456155"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13009470546",
+        "amenity": "charging_station",
+        "brand": "Terpel",
+        "name": "Punto de carga Voltex Autopista Norte"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.5643331,
+          6.3012044
+        ]
+      },
+      "id": "node/13009470546"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13009483977",
+        "amenity": "charging_station",
+        "brand": "Terpel",
+        "name": "Punto de carga Voltex Popalito"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.2880723,
+          6.4702501
+        ]
+      },
+      "id": "node/13009483977"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13009490527",
+        "amenity": "charging_station",
+        "brand": "Terpel",
+        "name": "Punto de carga Voltex Las Palmas (Aguachica)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.603548,
+          8.2531203
+        ]
+      },
+      "id": "node/13009490527"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13009505862",
+        "amenity": "charging_station",
+        "name": "Punto de carga Voltex Fátima Buenavista La Apartada"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.4125642,
+          8.1358885
+        ]
+      },
+      "id": "node/13009505862"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13009509697",
+        "amenity": "charging_station",
+        "brand": "Terpel",
+        "name": "Punto de carga Voltex Pie del Cerro"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.5414253,
+          10.4215536
+        ]
+      },
+      "id": "node/13009509697"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13009522234",
+        "amenity": "charging_station",
+        "brand": "Celsia",
+        "name": "Punto de carga CCO Concesión La Pintada"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.6719932,
+          5.802665
+        ]
+      },
+      "id": "node/13009522234"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13009525473",
+        "amenity": "charging_station",
+        "brand": "Terpel",
+        "name": "Punto de carga Voltex Montecarmelo"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.9109402,
+          11.0102696
+        ]
+      },
+      "id": "node/13009525473"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13009555873",
+        "amenity": "charging_station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.753745,
+          4.469862
+        ]
+      },
+      "id": "node/13009555873"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13009627581",
+        "amenity": "charging_station",
+        "brand": "Celsia",
+        "name": "Punto de carga Mercacentro No. 10"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.1764007,
+          4.4157339
+        ]
+      },
+      "id": "node/13009627581"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13009631797",
+        "amenity": "charging_station",
+        "brand": "Celsia",
+        "name": "Punto de carga Localiza Sabaneta"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.612199,
+          6.1565754
+        ]
+      },
+      "id": "node/13009631797"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13009647107",
+        "access": "yes",
+        "amenity": "charging_station",
+        "brand": "Celsia",
+        "name": "Punto de carga Subestación El Papayo",
+        "operator": "Celsia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.2054158,
+          4.428589
+        ]
+      },
+      "id": "node/13009647107"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13009660822",
+        "amenity": "charging_station",
+        "brand": "EPM",
+        "name": "Punto de carga CHEC Ecoestación CDA Caldas"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.483464,
+          5.0593029
+        ]
+      },
+      "id": "node/13009660822"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13009665841",
+        "amenity": "charging_station",
+        "brand": "Celsia",
+        "name": "Punto de carga Terminal Tuluá"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.1779981,
+          4.098639
+        ]
+      },
+      "id": "node/13009665841"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13009670207",
+        "amenity": "charging_station",
+        "brand": "EPM",
+        "name": "Punto de carga Restaurante Doña Rosa (La Pintada)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.606838,
+          5.7414966
+        ]
+      },
+      "id": "node/13009670207"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13009673810",
+        "amenity": "charging_station",
+        "name": "Punto de carga Enel Olímpica Chicó Reservado Calle 97 con 11"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.0449746,
+          4.680816
+        ]
+      },
+      "id": "node/13009673810"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13009676655",
+        "amenity": "charging_station",
+        "brand": "EVX",
+        "name": "Punto de carga Carulla La Alhambra"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.0576278,
+          4.6989313
+        ]
+      },
+      "id": "node/13009676655"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13009696528",
+        "amenity": "charging_station",
+        "brand": "EVX",
+        "name": "Punto de carga Clínica Nicolás de Federmán"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.0826187,
+          4.6493972
+        ]
+      },
+      "id": "node/13009696528"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13009697994",
+        "amenity": "charging_station",
+        "brand": "EVX",
+        "name": "Punto de carga Éxito de Modelia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1202235,
+          4.6653087
+        ]
+      },
+      "id": "node/13009697994"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13009700956",
+        "amenity": "charging_station",
+        "brand": "EVX",
+        "name": "Punto de carga San Andresito Carrera 38"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1026477,
+          4.6147642
+        ]
+      },
+      "id": "node/13009700956"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13009702030",
+        "amenity": "charging_station",
+        "brand": "EVX",
+        "name": "Punto de carga Terminal de Transportes Salitre"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1155898,
+          4.6538763
+        ]
+      },
+      "id": "node/13009702030"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13009802968",
+        "amenity": "charging_station",
+        "brand": "EPM",
+        "name": "Punto de carga EDEQ Tambo La Manuela"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.5661451,
+          5.050202
+        ]
+      },
+      "id": "node/13009802968"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13009851284",
+        "amenity": "charging_station",
+        "name": "Punto de carga Chevrolet Llano Grande (Villavicencio)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.6343727,
+          4.1154316
+        ]
+      },
+      "id": "node/13009851284"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13009864968",
+        "amenity": "charging_station",
+        "brand": "EPM",
+        "name": "Punto de carga CHEC Ecoestación Mall Plaza"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.4904234,
+          5.0658656
+        ]
+      },
+      "id": "node/13009864968"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13009874499",
+        "amenity": "charging_station",
+        "name": "Punto de carga Chevrolet Autopacífico Norte (Cali)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.5204017,
+          3.4711814
+        ]
+      },
+      "id": "node/13009874499"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13009881296",
+        "amenity": "charging_station",
+        "brand": "EPM",
+        "name": "Punto de carga Autolitoral Miramar Chevrolet"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.8412442,
+          11.0064878
+        ]
+      },
+      "id": "node/13009881296"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13009908337",
+        "amenity": "charging_station",
+        "name": "Punto de carga Chevrolet Autogrande"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1467671,
+          4.5946734
+        ]
+      },
+      "id": "node/13009908337"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13009929876",
+        "amenity": "charging_station",
+        "name": "Punto de carga Chevrolet Ayurá Las Vegas"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.5855188,
+          6.1833561
+        ]
+      },
+      "id": "node/13009929876"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13009943281",
+        "amenity": "charging_station",
+        "name": "Punto de carga Centro Comercial Sorpresas"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.0461238,
+          4.7212465
+        ]
+      },
+      "id": "node/13009943281"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13009950605",
+        "amenity": "charging_station",
+        "brand": "Terpel",
+        "name": "Punto de carga Voltex INTEXZONA (Cota)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1605568,
+          4.7516985
+        ]
+      },
+      "id": "node/13009950605"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13009954348",
+        "amenity": "charging_station",
+        "name": "Punto de carga Chevrolet Autolarte Sur"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.5859989,
+          6.1875891
+        ]
+      },
+      "id": "node/13009954348"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13009954415",
+        "amenity": "charging_station",
+        "name": "Punto de carga Exposiciones EDS Colibrí"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.575598,
+          6.2379526
+        ]
+      },
+      "id": "node/13009954415"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13009955750",
+        "amenity": "charging_station",
+        "brand": "EPM",
+        "name": "Punto de carga CDA Los Álamos"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.5667774,
+          6.2631088
+        ]
+      },
+      "id": "node/13009955750"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13009958098",
+        "amenity": "charging_station",
+        "name": "Punto de carga Primax Acopio (Yumbo)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.5206641,
+          3.5081253
+        ]
+      },
+      "id": "node/13009958098"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13009958897",
+        "amenity": "charging_station",
+        "name": "Punto de carga Chevrolet Campesa (Bucaramanga)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.1147261,
+          7.1113249
+        ]
+      },
+      "id": "node/13009958897"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13009960493",
+        "amenity": "charging_station",
+        "brand": "Celsia",
+        "name": "Punto de carga Celsia Yumbo"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.4994136,
+          3.5209127
+        ]
+      },
+      "id": "node/13009960493"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13009960814",
+        "amenity": "charging_station",
+        "brand": "EPM",
+        "name": "Punto de carga Texaco Combuscol Aeropuerto José María Córdova"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.4421272,
+          6.1794985
+        ]
+      },
+      "id": "node/13009960814"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13009961999",
+        "amenity": "charging_station",
+        "name": "Punto de carga Fundación Santafé"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.0330609,
+          4.6957757
+        ]
+      },
+      "id": "node/13009961999"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13009962720",
+        "amenity": "charging_station",
+        "name": "Punto de carga Chevrolet San Jorge Carrera 30"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1077224,
+          4.5986903
+        ]
+      },
+      "id": "node/13009962720"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13009967299",
+        "amenity": "charging_station",
+        "name": "Punto de carga Chevrolet Andar - Megataller"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.5706348,
+          6.2267124
+        ]
+      },
+      "id": "node/13009967299"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13009973824",
+        "amenity": "charging_station",
+        "brand": "EPM",
+        "name": "Punto de carga Tambo Jardín"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.6069691,
+          4.6887306
+        ]
+      },
+      "id": "node/13009973824"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13009973825",
+        "amenity": "charging_station",
+        "brand": "MUBON",
+        "name": "Punto de carga Éxito Colina"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.066414,
+          4.7346309
+        ]
+      },
+      "id": "node/13009973825"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13009974014",
+        "amenity": "charging_station",
+        "brand": "EPM",
+        "name": "Punto de carga EDS Santa María (Sabaneta)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.6195099,
+          6.1532823
+        ]
+      },
+      "id": "node/13009974014"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13009974015",
+        "amenity": "charging_station",
+        "brand": "EPM",
+        "name": "Punto de carga CENS Ocaña"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.3594587,
+          8.2539631
+        ]
+      },
+      "id": "node/13009974015"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13009981390",
+        "amenity": "charging_station",
+        "brand": "EPM",
+        "name": "Punto de carga EDS Texaco Vegas (Envigado)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.5884153,
+          6.1790815
+        ]
+      },
+      "id": "node/13009981390"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13009982737",
+        "amenity": "charging_station",
+        "name": "Punto de carga Hotel Cariongo (Pamplona)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.650768,
+          7.3731265
+        ]
+      },
+      "id": "node/13009982737"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13009982804",
+        "amenity": "charging_station",
+        "name": "Punto de carga Chevrolet Autoshop (Neiva)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.2831229,
+          2.9029868
+        ]
+      },
+      "id": "node/13009982804"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13009983193",
+        "amenity": "charging_station",
+        "name": "Punto de carga Chevrolet Autosuperior (Cali)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.5092862,
+          3.4696948
+        ]
+      },
+      "id": "node/13009983193"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13009985449",
+        "amenity": "charging_station",
+        "brand": "MEEP",
+        "name": "Punto de carga Electrolinera Meep Energía de Pereira Cuba"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.736923,
+          4.8034842
+        ]
+      },
+      "id": "node/13009985449"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13009987016",
+        "amenity": "charging_station",
+        "name": "Punto de carga Chevrolet Codiesel La Rosita (Bucaramanga)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.1168457,
+          7.119034
+        ]
+      },
+      "id": "node/13009987016"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13009988556",
+        "amenity": "charging_station",
+        "name": "Punto de carga Taller Autos Bencar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.0562263,
+          4.7252638
+        ]
+      },
+      "id": "node/13009988556"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13009989241",
+        "amenity": "charging_station",
+        "name": "Punto de carga Audi Colwagen (Medellín)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.5810308,
+          6.214252
+        ]
+      },
+      "id": "node/13009989241"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13009993537",
+        "amenity": "charging_station",
+        "name": "Punto de carga La Glorieta II (Buga)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.31197,
+          3.8950255
+        ]
+      },
+      "id": "node/13009993537"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13009998889",
+        "amenity": "charging_station",
+        "brand": "Cootracaime",
+        "name": "Punto de carga EDS Terpel Cootracaime (Cajamarca)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.4316451,
+          4.440262
+        ]
+      },
+      "id": "node/13009998889"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13009999858",
+        "amenity": "charging_station",
+        "name": "Punto de carga Universidad de Antioquia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.5682439,
+          6.2692386
+        ]
+      },
+      "id": "node/13009999858"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13010000994",
+        "amenity": "charging_station",
+        "name": "Universidad EAN (Bogotá)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.0550994,
+          4.6631245
+        ]
+      },
+      "id": "node/13010000994"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13010002306",
+        "amenity": "charging_station",
+        "name": "Punto de carga CENS C. C. Unicentro (Cúcuta)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.4936997,
+          7.9167322
+        ]
+      },
+      "id": "node/13010002306"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13010002963",
+        "amenity": "charging_station",
+        "brand": "Terpel",
+        "name": "Punto de carga Voltex Trinidad"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.124409,
+          4.6226935
+        ]
+      },
+      "id": "node/13010002963"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13010019591",
+        "amenity": "charging_station",
+        "name": "Punto de carga Smartcharge San Lorenzo"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.0577999,
+          5.7889766
+        ]
+      },
+      "id": "node/13010019591"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13010023212",
+        "amenity": "charging_station",
+        "name": "Punto de carga Salud Sura Portal del Genovés"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.8406099,
+          11.0198765
+        ]
+      },
+      "id": "node/13010023212"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13010025702",
+        "amenity": "charging_station",
+        "name": "Punto de carga Centro Comercial Atlantis Plaza"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.0559846,
+          4.666087
+        ]
+      },
+      "id": "node/13010025702"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13010029817",
+        "amenity": "charging_station",
+        "name": "Punto de carga Centro Comercial Carrera"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.0728274,
+          4.6070654
+        ]
+      },
+      "id": "node/13010029817"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13010031521",
+        "amenity": "charging_station",
+        "brand": "EPM",
+        "name": "Punto de carga Portal del Quindío"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.6551769,
+          4.5583993
+        ]
+      },
+      "id": "node/13010031521"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13010043978",
+        "amenity": "charging_station",
+        "name": "Punto de carga Concesionario Marcali (Bogotá)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.0678119,
+          4.6227779
+        ]
+      },
+      "id": "node/13010043978"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13010048854",
+        "amenity": "charging_station",
+        "name": "Punto de carga Parque Los Ejidos"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1008983,
+          4.6149539
+        ]
+      },
+      "id": "node/13010048854"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13015491671",
+        "amenity": "charging_station",
+        "name": "Punto de carga Compensar Avenida 68"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.099648,
+          4.6599674
+        ]
+      },
+      "id": "node/13015491671"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13015563391",
+        "amenity": "charging_station",
+        "name": "Punto de carga Compensar Lagomar (Girardot)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.7674069,
+          4.3229585
+        ]
+      },
+      "id": "node/13015563391"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13017542768",
+        "amenity": "charging_station",
+        "name": "Punto de carga Unicentro"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.041192,
+          4.7006429
+        ]
+      },
+      "id": "node/13017542768"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13017555397",
+        "amenity": "charging_station",
+        "name": "Punto de carga Éxito de Modelia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1190539,
+          4.6603329
+        ]
+      },
+      "id": "node/13017555397"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13725808889",
+        "access": "yes",
+        "addr:city": "Pereira",
+        "addr:country": "CO",
+        "addr:street": "Vía Cerritos",
+        "amenity": "charging_station",
+        "authentication:app": "yes",
+        "authentication:none": "no",
+        "brand": "Meep",
+        "capacity": "2",
+        "charging": "slow",
+        "fee": "yes",
+        "name": "Meep Charging - Castilla Plaza",
+        "network": "Meep",
+        "operator": "Meep",
+        "operator:website": "https://www.meep.com.co",
+        "parking:fee": "no",
+        "payment:credit_cards": "yes",
+        "payment:debit_cards": "yes",
+        "socket:type1": "1",
+        "socket:type1:output": "7.4 kW",
+        "socket:type2": "1",
+        "socket:type2:output": "7.4 kW"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.8326309,
+          4.8036342
+        ]
+      },
+      "id": "node/13725808889"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13760035296",
+        "access": "yes",
+        "amenity": "charging_station",
+        "brand": "Empresa de Energia de Pereira",
+        "capacity": "2",
+        "payment:app": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.8178657,
+          4.8069787
+        ]
+      },
+      "id": "node/13760035296"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13829961510",
+        "access": "yes",
+        "amenity": "charging_station",
+        "brand": "MEEP",
+        "capacity": "2",
+        "charge": "1323 COP",
+        "operator": "MEEP ENERGIA DE PEREIRA",
+        "payment:app": "yes",
+        "socket:type1": "7.4 kw",
+        "socket:type2": "7.4 kw"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.9329257,
+          4.7572532
+        ]
+      },
+      "id": "node/13829961510"
+    }
+  ]
+}
